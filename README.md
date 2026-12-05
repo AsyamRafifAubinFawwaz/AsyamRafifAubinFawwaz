@@ -9,7 +9,7 @@
 <h1 align="center">Hi, I'm Asyam Rafif Aubin Fawwaz 👋</h1>
 
 <p align="center">
-🎓 Informatics Engineering Student @ <b>Politeknik Negeri Jember (POLIJE)</b> &nbsp;|&nbsp; 💻 Full-Stack Web Developer
+🎓 Informatics Engineering Student @ <b>Politeknik Negeri Jember</b> &nbsp;|&nbsp; 💻 Full-Stack Web Developer
 </p>
 
 <p align="center">
@@ -73,13 +73,13 @@ Passionate about building modern, scalable web applications, RESTful APIs, and c
 
 ## 🚀 Featured Projects
 
-<!-- 📝 Ganti nama proyek, deskripsi, tech stack, dan link Demo/Repo sesuai portofolio kamu -->
+<!-- 📝 Ganti link "#" dengan repo asli kalau sudah publik -->
 
 | Project | Description | Tech Stack | Link |
 |:--|:--|:--|:--|
-| **Project Name 1** | Singkat & jelas — masalah apa yang diselesaikan proyek ini | `Laravel` `React` `Tailwind CSS` | [🔗 Demo](#) · [📂 Repo](#) |
-| **Project Name 2** | Singkat & jelas — masalah apa yang diselesaikan proyek ini | `Vue.js` `Node.js` `MySQL` | [🔗 Demo](#) · [📂 Repo](#) |
-| **Project Name 3** | Singkat & jelas — masalah apa yang diselesaikan proyek ini | `PHP` `Bootstrap` `PostgreSQL` | [🔗 Demo](#) · [📂 Repo](#) |
+| **YUDA — Yuk Udahin Doomscrolling Akut** | Mobile companion app that helps users recognize, schedule, and reduce doomscrolling habits through timed break interventions and daily analytics. | `React Native` `Laravel` `TypeScript` `MySQL` `Gemini API` | [📂 Repo](https://github.com/hanNajib/Yuda-Logicodix) |
+| **SARPRASIN** | School facility reporting & asset management platform built with Clean Architecture, supporting multi-role workflows (student, admin, technician) and real-time audit trails. | `Laravel 12` `Tailwind CSS v4` `MySQL` | [🔗 Demo](https://sarprasin.motrack.web.id/) · [📂 Repo](#) |
+| **FIRMAN** | Company profile & resource management website for TEFA Fish Canning POLIJE — product catalog, production process showcase, and WhatsApp-based pre-order flow. | `HTML5` `CSS3` `JavaScript` `Bootstrap` | [🔗 Demo](https://firman.mieayamproject.web.id/) · [📂 Repo](#) |
 
 <br>
 
@@ -110,14 +110,14 @@ Passionate about building modern, scalable web applications, RESTful APIs, and c
 
 ## 📫 Connect with Me
 
-<!-- 🔗 Ganti semua href="#" dengan link LinkedIn, Instagram, Email, dan Portfolio kamu -->
-
 <p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/asyam-rafif/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.instagram.com/rafif3207"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="mailto:youremail@example.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 </p>
+
+<!-- 🔗 Ganti href email & portfolio ("#") sesuai data kamu -->
 
 <br>
 
@@ -125,8 +125,7 @@ Passionate about building modern, scalable web applications, RESTful APIs, and c
 
 <!--
 📌 CHECKLIST sebelum publish:
-1. Ganti semua "RafifRF" → username GitHub asli kamu (ada 3 tempat: GitHub Stats, Top Langs, Streak, Duolingo)
-2. Isi link Demo/Repo di tabel Featured Projects
-3. Isi href="#" di bagian Connect with Me (LinkedIn, Instagram, Email, Portfolio)
-4. Aktifkan GitHub Stats jika akun kamu private → tambahkan parameter &count_private=true (sudah include)
+1. Ganti semua "RafifRF" → username GitHub asli kamu (GitHub Stats, Top Langs, Streak, Duolingo)
+2. Isi link Repo SARPRASIN & FIRMAN kalau sudah publik
+3. Isi href email & Portfolio di bagian Connect with Me
 -->
